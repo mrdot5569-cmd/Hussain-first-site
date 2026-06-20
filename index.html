@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hussain's first site</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 420px;
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .cover-photo {
+            background: url(Gemini_Generated_Image_1a405e1a405e1a40.png) center/cover no-repeat;
+            height: 140px;
+            position: relative;
+        }
+
+        .profile-image-container {
+            margin-top: -70px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            border: 5px solid #ffffff;
+            object-fit: cover;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .profile-info {
+            padding: 25px;
+        }
+
+        .name {
+            font-size: 26px;
+            color: #1a2a3a;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .title {
+            font-size: 13px;
+            color: #00b4db;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .bio {
+            color: #555555;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            background: #f7f9fa;
+            padding: 15px;
+            border-radius: 12px;
+            border-bottom: 3px solid #00b4db;
+        }
+
+        .gallery-section {
+            margin-bottom: 25px;
+        }
+
+        .gallery-title {
+            font-size: 15px;
+            color: #1a2a3a;
+            text-align: left;
+            margin-bottom: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 95px;
+            border-radius: 10px;
+            object-fit: cover;
+            transition: transform 0.2s ease;
+            cursor: pointer;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #00b4db 0%, #0083b0 100%);
+            color: white;
+            padding: 12px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(0, 180, 219, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #0083b0 0%, #00b4db 100%);
+            box-shadow: 0 8px 20px rgba(0, 180, 219, 0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <!-- Background Cover Photo -->
+        <div class="cover-photo"></div>
+
+        <!-- Main Profile Picture -->
+        <div class="profile-image-container">
+            <img src="IMG_20260511_122941.JPG" class="profile-img" alt="Main Profile Picture">
+        </div>
+
+        <!-- Boy's Information Section -->
+        <div class="profile-info">
+            <h2 class="name">Hussain</h2>
+            <p class="title">Smart Web Developer & Tech Explorer</p>
+            <p class="bio">
+                "Hey! I'm an intelligent tech lover from Layyah, born on November 28, 2010. I started my schooling journey at Shah Habib School and recently finished my matric from MC No. 1 School. I have a huge passion for exploring—whether it's discovering the world or diving into a great game. I love experimenting with new things and building cool stuff on the web!"
+            </p>
+
+            <!-- Pictures Gallery Section -->
+            <div class="gallery-section">
+                <h3 class="gallery-title">Recent Clicks</h3>
+                <div class="gallery">
+                    <img src="IMG-20260530-WA0054.jpg" class="gallery-img" alt="Gallery Image 1">
+                    <img src="IMG-20260530-WA0026.jpg" class="gallery-img" alt="Gallery Image 2">
+                    <img src="IMG-20260515-WA0023.jpg" class="gallery-img" alt="Gallery Image 3">
+                </div>
+            </div>
+
+            <!-- Action Button -->
+            <a href="hussaixshamsha@gmail.com" class="btn">Let's Connect</a>
+        </div>
+    </div>
+
+</body>
+</html>
